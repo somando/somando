@@ -11,7 +11,6 @@
 
 - 🏢 Working at [TwoGate](https://github.com/twogate)
 - 🛠️ Building web apps, LINE integrations, and infrastructure as code
-- 🎓 Writing practical technical manuals at [somando/manual](https://github.com/somando/manual)
 - 🌐 More about me and my work: [somando.jp](https://somando.jp)
 
 ## GitHub Stats
